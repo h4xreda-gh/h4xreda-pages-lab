@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: passwd
 ---
-# PAGES_SITE_MARKER_abc123
-hello pages lab
+SITE_MARKER_TRAVERSAL
+{% include passwd %}
